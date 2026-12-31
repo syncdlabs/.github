@@ -2,7 +2,7 @@
   <img width="960" height="370" alt="LogoWhiteBackground" src="https://github.com/user-attachments/assets/5a67f2ff-48c2-42c3-9f1a-99e78865095a" />
   <br /><br />
   <a href="https://discord.gg/HNHbN9F2Pp"><strong>Discord</strong></a> &nbsp;•&nbsp;
-  <a href="https://x.com/syncdstudios"><strong>X</strong></a> &nbsp;•&nbsp;
+  <a href="https://x.com/syncdlabs"><strong>X</strong></a> &nbsp;•&nbsp;
   <a href="https://roblox.com/communities/13709513/syncd"><strong>Roblox</strong></a>
 </div>
 
